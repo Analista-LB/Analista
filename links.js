@@ -51,6 +51,12 @@ const siteConfig = {
           description: "Planilla de excepciones de clientes",
           url: "https://docs.google.com/spreadsheets/d/1mxGY0l0cf51ZpK3OQxggLQHF5WgpvEbSjMoxeTYcZ2c/edit?usp=drivesdk",
           icon: "🗂️"
+        },
+        {
+          name: "FERIADOS",
+          description: "Planilla de feriados",
+          url: "https://docs.google.com/spreadsheets/d/1kagMJ1ElbEXa8_eUwb1iSbZw6Hzqi2p6k5NFEe0_V3w/edit?gid=1603713022#gid=1603713022",
+          icon: "📅"
         }
       ]
     },
