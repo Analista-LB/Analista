@@ -16,4 +16,4 @@ Los enlaces del HTML a CSS, JavaScript y favicon son relativos, por lo que funci
 
 ## Recursos locales
 
-Los iconos de Lucide y la tipografía Inter se sirven desde este proyecto, sin depender de una CDN. Sus licencias están en `assets/LUCIDE-LICENSE` y `assets/INTER-LICENSE.txt`. El diseño conserva una única columna y respeta la preferencia de movimiento reducido del dispositivo.
+Los iconos de Lucide y las tipografías Inter y Barlow Condensed se sirven desde este proyecto, sin depender de una CDN. Sus licencias están en `assets/LUCIDE-LICENSE`, `assets/INTER-LICENSE.txt` y `assets/BARLOW-LICENSE.txt`. El diseño editorial utiliza negro, grafito y blanco con acentos rojos, categorías numeradas y una textura SVG monocromática local. Conserva una única columna y respeta la preferencia de movimiento reducido del dispositivo.

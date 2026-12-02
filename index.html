@@ -3,34 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#090d14">
+  <meta name="theme-color" content="#0b0b0c">
   <meta name="description" content="Accesos de trabajo de Analista Grupo LuanBeer, organizados en un solo lugar.">
   <title>Analista Grupo LuanBeer · Panel de accesos</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=20261202">
-  <script src="icons.js?v=20261202" defer></script>
-  <script src="links.js?v=20261202" defer></script>
-  <script src="script.js?v=20261202" defer></script>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261202-editorial">
+  <link rel="preload" href="assets/editorial-display.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=20261202-editorial">
+  <script src="icons.js?v=20261202-editorial" defer></script>
+  <script src="links.js?v=20261202-editorial" defer></script>
+  <script src="script.js?v=20261202-editorial" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#search">Ir al buscador</a>
   <div class="page-shell">
     <header class="masthead">
       <div class="brand-row">
-        <div class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg>
+        <div class="brand-lockup">
+          <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h7v7H4zM13 13h7v7h-7zM13 4h7v7M4 13v7h7"/></svg>
+          <p class="eyebrow">DIRECTORIO DE TRABAJO</p>
         </div>
-        <p class="eyebrow">GRUPO LUANBEER <span>DIRECTORIO DE ACCESOS</span></p>
+        <span class="brand-code" aria-hidden="true">GLB <span>/</span> PERSONAL</span>
       </div>
-      <h1 id="site-title">Analista Grupo LuanBeer</h1>
-      <p class="intro" id="site-description">Todos los accesos importantes de trabajo, organizados en un solo lugar.</p>
+      <div class="hero-content">
+        <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span class="art-cross"></span><span class="art-block"></span><span class="art-coordinate">GLB — 01</span></div>
+        <h1 id="site-title"><span class="title-main">Analista</span><span class="title-rest">Grupo LuanBeer</span></h1>
+        <p class="intro" id="site-description">Todos los accesos importantes de trabajo, organizados en un solo lugar.</p>
+      </div>
+      <div class="header-rule" aria-hidden="true"><span></span></div>
     </header>
     <main class="workspace">
       <div class="toolbar">
         <label class="search-field" for="search">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.6"/><path d="m16 16 5 5"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.6"/><path d="m16 16 5 5"/></svg>
           <span class="visually-hidden">Buscar acceso</span>
           <input id="search" type="search" placeholder="Buscar acceso..." autocomplete="off" spellcheck="false" aria-controls="categories">
+          <span class="search-decoration" aria-hidden="true"></span>
         </label>
         <p id="counter" class="visually-hidden" role="status" aria-live="polite"></p>
       </div>
@@ -38,7 +45,7 @@
       <p id="empty" class="empty-state" hidden>No encontré accesos que coincidan con la búsqueda.</p>
       <noscript><p class="empty-state">Activá JavaScript para ver y buscar los accesos.</p></noscript>
     </main>
-    <footer><span id="footer-label">Analista Grupo LuanBeer</span><span class="footer-dot" aria-hidden="true"></span><span id="year"></span></footer>
+    <footer><span id="footer-label">Analista Grupo LuanBeer</span><span class="footer-year">© <span id="year"></span></span></footer>
   </div>
 </body>
 </html>

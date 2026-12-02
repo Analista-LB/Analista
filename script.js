@@ -9,7 +9,15 @@
   const counter = document.getElementById("counter");
   const empty = document.getElementById("empty");
 
-  title.textContent = siteConfig.title;
+  // Keep the configured title intact while separating the editorial headline.
+  const [lead, ...rest] = String(siteConfig.title).trim().split(/\s+/);
+  const mainTitle = document.createElement("span");
+  mainTitle.className = "title-main";
+  mainTitle.textContent = lead;
+  const subTitle = document.createElement("span");
+  subTitle.className = "title-rest";
+  subTitle.textContent = rest.join(" ");
+  title.replaceChildren(mainTitle, document.createTextNode(" "), subTitle);
   description.textContent = siteConfig.description;
   footer.textContent = siteConfig.title;
   document.title = `${siteConfig.title} · Panel de accesos`;
@@ -69,7 +77,9 @@
       const heading = element("div", "category-heading");
       const label = element("h2", "category-title");
       label.id = `category-${index}`;
-      label.append(vectorIcon(category.icon), document.createTextNode(category.name));
+      label.textContent = category.name;
+      const categoryNumber = element("span", "category-number", String(index + 1).padStart(2, "0"));
+      categoryNumber.setAttribute("aria-hidden", "true");
       section.setAttribute("aria-labelledby", label.id);
       const cards = element("div", "card-grid");
       matching.forEach((link) => {
@@ -77,9 +87,9 @@
         if (card) { cards.append(card); count++; }
       });
       if (cards.childElementCount) {
-        const categoryCount = element("span", "category-count", String(cards.childElementCount).padStart(2, "0"));
+        const categoryCount = element("span", "category-count", `${String(cards.childElementCount).padStart(2, "0")} ${cards.childElementCount === 1 ? "acceso" : "accesos"}`);
         categoryCount.setAttribute("aria-hidden", "true");
-        heading.append(label, categoryCount);
+        heading.append(categoryNumber, label, categoryCount);
         section.append(heading, cards);
         fragment.append(section);
       }
